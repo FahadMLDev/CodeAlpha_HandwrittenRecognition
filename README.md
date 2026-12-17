@@ -109,5 +109,5 @@ Python 3.12 is recommended for TensorFlow compatibility.
 - Try a deeper architecture or an ensemble of CNNs
 
 ## Author
-**[Your Name]**, Machine Learning Intern at [CodeAlpha](https://www.codealpha.tech)
-[LinkedIn profile link]
+**Muhammad Fahad**, Machine Learning Intern at [CodeAlpha](https://www.codealpha.tech)
+
